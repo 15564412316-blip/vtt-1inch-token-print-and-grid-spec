@@ -1,0 +1,71 @@
+{
+  "last_verified": "2026-12",
+  "vtt_platforms": [
+    {
+      "platform": "Foundry VTT",
+      "grid_px": "100 px/sq (50 px min)",
+      "recommended_medium_px": "400x400 px (200-512px)",
+      "formats": [
+        "WebP",
+        "PNG",
+        "JPG",
+        "SVG",
+        "AVIF"
+      ]
+    },
+    {
+      "platform": "Roll20",
+      "grid_px": "70 px/sq standard",
+      "recommended_medium_px": "280x280 px (4x crisp) or 512x512 px",
+      "file_limit": "20 MB Free / 50 MB Plus / 100 MB Pro",
+      "formats": [
+        "PNG",
+        "JPG",
+        "GIF"
+      ]
+    },
+    {
+      "platform": "Owlbear Rodeo 2.x",
+      "grid_px": "Auto DPI / grid scale",
+      "recommended_medium_px": "280-512 px WebP/PNG",
+      "formats": [
+        "WebP",
+        "PNG",
+        "JPG"
+      ]
+    },
+    {
+      "platform": "Fantasy Grounds Unity",
+      "grid_px": "< 100 px/sq maps",
+      "recommended_medium_px": "<= 512x512 px",
+      "recommended_large_px": "<= 1024x1024 px"
+    }
+  ],
+  "physical_5e_print_calibration_300dpi": {
+    "Medium_1in": {
+      "diameter_in": 1.0,
+      "diameter_mm": 25.4,
+      "px_at_300dpi": 300,
+      "bleed_mm": 0.5
+    },
+    "Large_2in": {
+      "diameter_in": 2.0,
+      "diameter_mm": 50.8,
+      "px_at_300dpi": 600,
+      "bleed_mm": 0.5
+    },
+    "Huge_3in": {
+      "diameter_in": 3.0,
+      "diameter_mm": 76.2,
+      "px_at_300dpi": 900,
+      "bleed_mm": 0.5
+    },
+    "Gargantuan_4in": {
+      "diameter_in": 4.0,
+      "diameter_mm": 101.6,
+      "px_at_300dpi": 1200,
+      "bleed_mm": 0.5
+    }
+  },
+  "interactive_reference": "https://vtttoken.com/"
+}
